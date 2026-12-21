@@ -29,6 +29,15 @@
       "live_url": null
     },
     {
+      "name": "rami-71",
+      "private": false,
+      "language": "TypeScript",
+      "created_at": "2026-12-21T14:50:56Z",
+      "description": "Rami 71 multijoueur en ligne, gratuit et sans serveur (bêta)",
+      "html_url": "https://github.com/micka2000/rami-71",
+      "live_url": "https://micka2000.github.io/rami-71/"
+    },
+    {
       "name": "shiller-pe-simulator",
       "private": false,
       "language": "Python",
